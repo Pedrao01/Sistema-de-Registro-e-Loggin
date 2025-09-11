@@ -70,8 +70,7 @@ Sistema-de-Registro-e-Loggin-master/
 Adicione prints do sistema na pasta `images/` com os nomes abaixo:
 
 ### 🔹 Se registrando:
-![Se registrando](<img width="503" height="239" alt="image" src="https://github.com/user-attachments/assets/e020bed0-a1d6-4fca-8c3b-179a9c306629" />
-)
+![Se registrando](./images/registrando.png)
 
 ### 🔹 Registrado com sucesso:
 ![Registrado com sucesso](./images/registrado_com_sucesso.png)
