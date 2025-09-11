@@ -79,7 +79,7 @@ Adicione prints do sistema na pasta `images/` com os nomes abaixo:
 ![Tentativa de registrar, sem sucesso](./images/registro_falhou.png)
 
 ### 🔹 Login com senha correta:
-![Login com senha correta](./images/login_sucesso.png)
+![Login com senha correta](./images/login_sucesso.png)(./images/tentativa_senha_correta)
 
 ### 🔹 Login com senha incorreta:
 ![Login com senha incorreta](./images/login_falhou.png)

@@ -1,4 +1,5 @@
 # Ambiente virtual (venv, .venv, etc.)
+scripts/
 venv/
 .venv/
 env/
