@@ -79,19 +79,9 @@ Adicione prints do sistema na pasta `images/` com os nomes abaixo:
 ![Tentativa de registrar, sem sucesso](./images/registro_falhou.png)
 
 ### 🔹 Login com senha correta:
-![Login com senha correta](./images/login_sucesso.png)(./images/tentativa_senha_correta)
+![tentativa_senha_correta.png](images%2Ftentativa_senha_correta.png)![Login com senha correta](./images/login_sucesso.png)
 
 ### 🔹 Login com senha incorreta:
-![Login com senha incorreta](./images/login_falhou.png)
+![tentativa_senha_correta.png](images%2Ftentativa_senha_correta.png)![Login com senha incorreta](./images/login_falhou.png)
 
-## 📌 Observações
-
-- Este sistema é **didático** e não deve ser usado em produção.  
-- Melhorias recomendadas:  
-  - Hash de senhas (ex.: `bcrypt`)  
-  - Banco de dados real (PostgreSQL, MySQL, SQLite)  
-  - Tratamento de sessões com `Flask-Login`  
-
----
-
-👨‍💻 Desenvolvido por [Antonio](https://github.com/SEU_USUARIO)
+👨‍💻 Desenvolvido por [Pedro](https://github.com/Pedrao01)
