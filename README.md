@@ -79,9 +79,11 @@ Adicione prints do sistema na pasta `images/` com os nomes abaixo:
 ![Tentativa de registrar, sem sucesso](./images/registro_falhou.png)
 
 ### 🔹 Login com senha correta:
-![tentativa_senha_correta.png](images%2Ftentativa_senha_correta.png)![Login com senha correta](./images/login_sucesso.png)
+![tentativa_senha_correta.png](images%2Ftentativa_senha_correta.png)
+![Login com senha correta](./images/login_sucesso.png)
 
 ### 🔹 Login com senha incorreta:
-![tentativa_senha_correta.png](images%2Ftentativa_senha_correta.png)![Login com senha incorreta](./images/login_falhou.png)
+![tentativa_senha_correta.png](images%2Ftentativa_senha_correta.png)
+![Login com senha incorreta](./images/login_falhou.png)
 
 👨‍💻 Desenvolvido por [Pedro](https://github.com/Pedrao01)
